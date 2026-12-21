@@ -1,5 +1,5 @@
 /** Invoice status values sent by invoice-api-demo. */
-export type InvoiceStatus = "unpaid" | "paid" | "refunded";
+export type InvoiceStatus = "unpaid" | "paid" | "settled" | "refunded";
 
 /** One row of GET /tenants/:tenant/invoices. Amounts are in satang. */
 export interface InvoiceSummary {
