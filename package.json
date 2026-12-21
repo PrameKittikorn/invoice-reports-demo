@@ -1,0 +1,14 @@
+{
+  "name": "invoice-reports-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Revenue reports built from invoice-api-demo (demo)",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test \"dist/test/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}
